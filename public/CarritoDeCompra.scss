@@ -1,0 +1,186 @@
+:root {
+    --azul: #050A3A;
+    --gris: #D4D7EB;
+    --blanco: #FFFFFF;
+    --amarrillo: #ffa900;
+    --verde: #00b74a;
+    --rojo: #f93154;
+    --verde-oscuro: #00913b;
+    --rojo-oscuro: #f80c35;
+}
+
+body {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    height: auto;
+    width: auto;
+    flex-direction: column;
+    background-color: aqua;
+    overflow: hidden;
+}
+
+* {
+    margin: 0%; 
+    padding: 0%;
+    box-sizing: border-box; 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    letter-spacing: 0.5px; 
+    font-weight: 600; 
+}
+
+.modal {
+    display: flex;
+    flex-direction: column;
+    width: 607px;
+    height: 452px;
+    background-color: black;
+    
+    .contenedor-titulo {
+        display: flex;
+        width: 100%;
+        height: 60px;
+        background-color: var(--azul);
+        align-items: center;
+        justify-content: center;
+
+        h2 {
+            color: var(--blanco);
+            font-weight: bold;
+            font-size: 28px;
+        }
+    }
+
+    .contenedor-compras {
+        display: flex;
+        width: 100%;
+        height: 337px;
+        background-color: var(--blanco);
+        flex-direction: column;
+        align-items: center; 
+        padding: 40px 0;
+
+        overflow: auto;
+        
+        
+
+        
+        .pedido{           
+            width: 85%;
+            height: auto;
+            background-color: var(--blanco);
+            justify-content: center;
+            margin-bottom: 20px;
+          
+
+            .nombre{
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .detalle{
+                display: flex;
+                width: 100%;
+                height: auto;
+                justify-content: space-between;
+                margin-top: 5px;
+                
+                padding-left: 10px;
+                background-color: var(--blanco);
+    
+                .datos{
+                    
+                    display: flex;
+                    width: 400px;
+                    height: auto;               
+                    justify-content:space-around;
+                    
+                    span{
+                        font-weight: bold;
+                        text-transform: none;
+                    }
+                    .marca{
+                        text-transform:uppercase;
+                    }
+                }
+    
+            }
+            .quitar{
+                border:none;
+                width: 70px;
+                height: 20px;
+                background-color: var(--azul);
+                color: var(--blanco);
+                border-radius: 5px;
+                cursor: pointer;
+                font-weight: bold;
+            }
+        }
+        
+    }
+
+    .opciones-compra {
+        display: flex;
+        width: 100%;
+        height: 55px;
+
+        .button-opciones {
+            display: flex;
+            width: 65%;
+            height: 100%;
+            background-color: var(--blanco);
+            align-items: center;
+            justify-content: center;
+
+            .btn {
+                width: 120px;
+                height: 30px;
+                margin: 15px;
+                padding: 4px 0px;
+                background-color: var(--azul);
+                border: none;
+                border-radius: 5px;
+                color: var(--blanco);
+                font-weight: bold;
+                font-size: 15px;
+                letter-spacing: 1px;
+                cursor: pointer;
+
+                
+            }
+            .continuar{
+                background-color:var(--verde) ;
+                &:hover{
+                    background-color: var(--verde-oscuro);
+                }
+            }
+
+            .cancelar{
+                background-color: var(--rojo);
+                &:hover{
+                    background-color: var(--rojo-oscuro);
+                }
+            }
+            
+        }
+
+        .total {
+            display: flex;
+            width: 35%;
+            height: 100%;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--blanco);
+            color: var(--azul);
+            font-size: 20px;
+            font-weight: bold;
+
+            .valor-total {
+                margin-left: 10px;
+                padding: 4px 15px;
+                border-radius: 5px;
+                background-color: var(--azul);
+                color: var(--blanco);
+            }
+        }
+    }
+}

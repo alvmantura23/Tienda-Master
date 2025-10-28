@@ -1,0 +1,164 @@
+:root {
+  --azul: #050a3a;
+  --gris: #d4d7eb;
+  --blanco: #ffffff;
+  --amarrillo: #ffa900;
+  --verde: #00b74a;
+  --rojo: #f93154;
+  --verde-oscuro: #00913b;
+  --rojo-oscuro: #f80c35;
+}
+
+body {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  height: auto;
+  width: auto;
+  flex-direction: column;
+  background-color: aqua;
+  overflow: hidden;
+}
+
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.modal {
+  display: flex;
+  flex-direction: column;
+  width: 607px;
+  height: 452px;
+  background-color: black;
+}
+.modal .contenedor-titulo {
+  display: flex;
+  width: 100%;
+  height: 60px;
+  background-color: var(--azul);
+  align-items: center;
+  justify-content: center;
+}
+.modal .contenedor-titulo h2 {
+  color: var(--blanco);
+  font-weight: bold;
+  font-size: 28px;
+}
+.modal .contenedor-compras {
+  display: flex;
+  width: 100%;
+  height: 337px;
+  background-color: var(--blanco);
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0;
+  overflow: auto;
+}
+.modal .contenedor-compras .pedido {
+  width: 85%;
+  height: auto;
+  background-color: var(--blanco);
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.modal .contenedor-compras .pedido .nombre {
+  font-weight: bold;
+  font-size: 20px;
+}
+.modal .contenedor-compras .pedido .detalle {
+  display: flex;
+  width: 100%;
+  height: auto;
+  justify-content: space-between;
+  margin-top: 5px;
+  padding-left: 10px;
+  background-color: var(--blanco);
+}
+.modal .contenedor-compras .pedido .detalle .datos {
+  display: flex;
+  width: 400px;
+  height: auto;
+  justify-content: space-around;
+}
+.modal .contenedor-compras .pedido .detalle .datos span {
+  font-weight: bold;
+  text-transform: none;
+}
+.modal .contenedor-compras .pedido .detalle .datos .marca {
+  text-transform: uppercase;
+}
+.modal .contenedor-compras .pedido .quitar {
+  border: none;
+  width: 70px;
+  height: 20px;
+  background-color: var(--azul);
+  color: var(--blanco);
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.modal .opciones-compra {
+  display: flex;
+  width: 100%;
+  height: 55px;
+}
+.modal .opciones-compra .button-opciones {
+  display: flex;
+  width: 65%;
+  height: 100%;
+  background-color: var(--blanco);
+  align-items: center;
+  justify-content: center;
+}
+.modal .opciones-compra .button-opciones .btn {
+  width: 120px;
+  height: 30px;
+  margin: 15px;
+  padding: 4px 0px;
+  background-color: var(--azul);
+  border: none;
+  border-radius: 5px;
+  color: var(--blanco);
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.modal .opciones-compra .button-opciones .continuar {
+  background-color: var(--verde);
+}
+.modal .opciones-compra .button-opciones .continuar:hover {
+  background-color: var(--verde-oscuro);
+}
+.modal .opciones-compra .button-opciones .cancelar {
+  background-color: var(--rojo);
+}
+.modal .opciones-compra .button-opciones .cancelar:hover {
+  background-color: var(--rojo-oscuro);
+}
+.modal .opciones-compra .total {
+  display: flex;
+  width: 35%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--blanco);
+  color: var(--azul);
+  font-size: 20px;
+  font-weight: bold;
+}
+.modal .opciones-compra .total .valor-total {
+  margin-left: 10px;
+  padding: 4px 15px;
+  border-radius: 5px;
+  background-color: var(--azul);
+  color: var(--blanco);
+}
+
+/*# sourceMappingURL=CarritoDeCompra.css.map */

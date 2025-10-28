@@ -1,0 +1,36 @@
+{
+  "name": "tiendavirtual",
+  "version": "1.0.0",
+  "description": "",
+
+  "main": "index.js",
+  "scripts": {
+    "watch-scss": "sass --watch public/CUS-3.scss:public/CUS-3.css public/CUS-4.scss:public/CUS-4.css public/DetallesDeCompra.scss:public/DetallesDeCompra.css public/CarritoDeCompra.scss:public/CarritoDeCompra.css public/CUS-2.scss:public/CUS-2.css public/CUS-5.scss:public/CUS-5.css public/CUS-6.scss:public/CUS-6.css public/CUS-1.scss:public/CUS-1.css public/CUS-7.scss:public/CUS-7.css public/CUS-8.scss:public/CUS-8.css public/CUS-9.scss:public/CUS-9.css public/Rol.scss:public/Rol.css",
+    "start-server": "nodemon server.js",
+    "start": "npm-run-all --parallel watch-scss start-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "acstiendavirtual": "file:",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "jwt-decode": "^4.0.0",
+    "multer": "^2.0.1",
+    "mysql2": "^3.10.3",
+    "node-fetch": "^2.7.0",
+    "tiendavirtual": "file:"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "npm-run-all": "^4.1.5",
+    "sass": "^1.77.8"
+
+  }
+
+  }
+
+

@@ -1,0 +1,81 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="DetallesDeCompra.css">
+        <title>Detalle de Compra</title>
+    </head>
+    <body>
+        <div class="modal">
+            <div class="contenedor-titulo">
+                <h2>Detalle de Compra</h2>
+            </div>
+            <div class="contenedor-compras">
+                <div class="entrega">
+                    <div class="scroll entrega">
+                        <label for="entrega-select">Entrega:</label>
+                        <label class="opcion"> Delivery</label>
+                        
+                        
+                    </div>
+                    <div class="contenedor-entrega">
+                        <div class="contenedor delivery active" id="contenedor-entrega-delivery">
+                            <div class="form-group">
+                                <label for="direccion-entrega">Direccion de entrega:</label>
+                                <input type="text" id="direccionEntrega">
+                            </div>
+                            <div class="form-group">
+                                <label for="numero-receptor">Numero de Receptor:</label>
+                                <input type="text" id="numeroReceptor">
+                            </div>
+                            <div class="form-group">
+                                <label for="receptor">Receptor:</label>
+                                <input type="text" id="receptor">
+                            </div>
+                        </div>
+                    
+                    </div>
+                </div>
+
+                <div class="tipoPago">
+                    <div class="scroll tipoPago">
+                        <label for="pago-select">Pago:</label>
+                        <label class="opcion"> Tarjeta</label>
+                    </div>
+                    <div class="contenedor-tipoPago">
+                        <div class="contenedor Tarjeta active" id="contenedor-tipoPago-Tarjeta">
+                        
+                            <div class="form-group">
+                                <label for="numero-receptor">Numero de tarjeta:</label>
+                                <input type="text" id="numeroTargeta">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="nombre-titular">Nombre del titular:</label>
+                                <input type="text" id="nombreTitular">
+                            </div>  
+                            <div class="form-group">
+                                <label for="fecha-vencimiento">Fecha de Vencimiento:</label>
+                                <input type="text" id="fechaVencimiento" placeholder="MM/AA" />
+
+                            </div>
+                        </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            <div class="opciones-compra">
+                <button type="button" class="boton comprar" id="botonComprar">Comprar</button>
+                <button type="submit" class="boton cancelar" id="retrocederACarrito">Atras</button>
+            </div>
+        </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Tu archivo JavaScript -->
+    <script src="DetallesDeCompra.js"></script>
+        
+    </body>
+    </html>

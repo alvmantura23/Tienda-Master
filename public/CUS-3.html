@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock</title>
+    <link rel="stylesheet" href="CUS-3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="contenedor-superior">
+        <div class="logo"></div>
+        <div class="centro">
+            <input type="text" class="buscar" placeholder="Buscar"></input>
+            <i class="fa fa-search search-icon"></i>
+            <div class="carrito">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+        </div>
+        <div class="perfil">
+            <div class="nombre-perfil" id="nombrePerfil"></div>
+            <div class="imagen-perfil" id="imagenPerfil"></div>
+            <div class="menu-perfil" id="menuPerfil">
+                <ul>
+                    <li id="cerrarSesion">Cerrar Sesión</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="contenedor-inferior">
+        <iframe class="CUS-4 active" src="CUS-4.html" id="contenedorCUS4" frameborder="0"></iframe>
+        <iframe class="CUS-5 hidden" src="CUS-5.html" frameborder="0" id="contenedorCUS5"></iframe>
+    </div>
+
+
+ <!-- Modal de agradecimiento (CUS-3.html) -->
+<div class="modal fade" id="modalAgradecimiento" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"> <!-- Agregado 'modal-dialog-centered' para centrar el modal verticalmente -->
+        <div class="modal-content">
+            <!-- Cabecera del modal con color personalizado -->
+            <div class="modal-header" style="background-color: #ffffff; justify-content: center;">
+                <h5 class="modal-title" id="modalLabel" style="color: #050A3A">¡Gracias por tu compra!</h5>
+            </div>
+            <!-- Cuerpo del modal -->
+            <div class="modal-body d-flex justify-content-center">
+                <img src="./img/gif/gracias.gif" alt="Gracias" class="img-fluid" style="width: 500px; height: 300px; object-fit: cover;">
+            </div>
+            <!-- Pie del modal con botón de color personalizado -->
+        </div>
+    </div>
+</div>
+
+    <div id="overlay" class="overlay"></div>
+    <iframe class="CarritoDeCompra" src="CarritoDeCompra.html" id="CarritoDeCompra" frameborder="0"></iframe>
+    <iframe class="DetallesDeCompra" src="DetallesDeCompra.html" id="DetallesDeCompra" frameborder="0"></iframe>
+   
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="CUS-3.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

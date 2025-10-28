@@ -1,0 +1,196 @@
+:root {
+    --azul: #050A3A;
+    --gris: #D4D7EB;
+    --blanco: #FFFFFF;
+    --amarrillo: #ffa900;
+    --verde: #00b74a;
+    --rojo: #f93154;
+    --verde-oscuro: #00913b;
+    --rojo-oscuro: #f80c35;
+}
+body{
+padding: 0;
+margin: 0;
+display: flex;
+height: 100vh;
+width: 100vw;
+overflow-y: hidden;
+
+    * {
+    margin: 0%; 
+    padding: 0%; 
+    box-sizing: border-box; 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    letter-spacing: 0.5px; 
+    font-weight: 600; 
+    }
+
+    .contenedor-menu{
+        display: flex;
+        width:206px ;
+        height: 633px;
+        background-color: var(--azul);
+        flex-direction: column;
+        align-items: center;
+        
+        .logo{
+            margin: 40px 0 80px 0;
+            width: 80%;
+            height: 20%; 
+            background-image:url('img/logoPagina/logo.png');
+            background-size: cover; 
+            background-position: center;
+        
+ 
+        }
+
+        .botones-menu{
+            
+            width: 100%;
+            height: auto;
+            background-color: var(--azul);
+            
+            .btn-menu{
+                display: flex;
+                width: 100%;
+                height: auto;
+                background-color: var(--azul);
+                flex-direction: column;
+                justify-content: start;
+                
+                .btn {
+                    width: 100%;
+                    font-weight: bold;
+                    background-color: var(--azul);
+                    color: var(--blanco);
+                    padding: 10px 0;
+                    border-radius: 0;
+                
+                    
+                    &:hover {
+                        background-color: var(--blanco);
+                        color: var(--azul);
+                        outline: none; 
+                    }
+                    
+                }
+            }
+        }
+    }
+
+    .contenedor-escritorio{
+        display: flex;
+        width:1160px ;
+        height: 633px;
+        background-color: var(--gris);
+        flex-direction: column;
+    
+        .contenedor-superior{
+            display: flex;
+            width: 100%;
+            height: 60px;
+            background-color: var(--blanco);
+            justify-content: end;
+
+            .perfil {
+                display: flex;
+                background-color: var(--blanco);
+                width: 275px;
+                height: 100%;
+                align-items: center;
+                
+        
+                .nombre-perfil {
+                    display: flex;
+                    color:var(--azul);
+                    background-color:var(--blanco);
+                    width: 180px;
+                    height: 30px;
+                    margin: 0px 10px;
+                    justify-content: end;
+                    align-items: center;
+                    font-weight: bold;
+                }
+        
+                .imagen-perfil {
+                    width: 40px;
+                    height: 40px;
+                    margin: 0 10px;
+                    background-color: var(--amarrillo);
+                    border-radius: 50px;
+                    cursor: pointer;
+                }
+                .menu-perfil {
+                    position: absolute;
+                    top: 65px;
+                    right: 10px;
+                    color: var(--blanco);
+                    font-weight: bold;
+                    background-color: var(--azul);
+                    border-radius: 5px;
+                    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
+                    display: none;
+        
+                    ul {
+                        list-style: none;
+                        margin: 0;
+                        padding: 0;
+                    }
+        
+                    li {
+                        padding: 10px;
+                        cursor: pointer;
+                        text-align: center;
+        
+                        &:hover {
+                            background-color: var(--blanco);
+                            color: var(--azul);
+                            font-weight: bold;
+                            
+                        }
+                    }
+                }
+            }
+        }
+
+        .contenedor-principal{
+            display: flex;
+            width: 100%;
+            height: 573px;
+
+            .CUS-7{
+                display: flex;
+                width: 100%;
+                height: 100%;
+
+                &.hidden{
+                    display:none;
+                }
+            }
+
+            .CUS-8{
+                display: flex;
+                width: 100%;
+                height: 100%;
+
+                &.hidden{
+                    display:none;
+                }
+            }
+
+            .CUS-9{
+                display: flex;
+                width: 100%;
+                height: 100%;
+
+                &.hidden{
+                    display:none;
+                }
+            }
+        }
+    }
+
+
+
+
+}

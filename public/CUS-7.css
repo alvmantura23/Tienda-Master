@@ -1,0 +1,93 @@
+:root {
+  --azul: #050A3A;
+  --gris: #D4D7EB;
+  --blanco: #FFFFFF;
+  --amarillo: #ffa900;
+  --verde: #00b74a;
+  --rojo: #f93154;
+  --verde-oscuro: #00913b;
+  --rojo-oscuro: #f80c35;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  width: 100vw;
+}
+body * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+body .contenedor-usuarios {
+  width: 100%;
+  height: 100%;
+  background-color: var(--gris);
+  padding: 20px;
+  overflow: hidden;
+}
+body .contenedor-usuarios .contenedor_tabla {
+  display: flex;
+  height: 535px;
+  justify-content: center;
+  box-sizing: border-box;
+  background-color: var(--blanco);
+  border-radius: 2%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+body .contenedor-usuarios .table-responsive {
+  width: 97%;
+  height: 535px;
+  overflow-y: auto;
+  margin: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  position: relative;
+  overflow-y: hidden;
+}
+body .contenedor-usuarios table thead th {
+  background-color: var(--azul);
+  color: var(--blanco);
+  text-align: center;
+  font-weight: bold;
+  font-size: 12px;
+  vertical-align: middle;
+  padding: 5px 0px;
+}
+body .contenedor-usuarios table tbody td {
+  background-color: var(--blanco);
+  font-size: 12px;
+  text-align: center;
+  vertical-align: middle;
+  padding: 8px 0px;
+}
+body .contenedor-usuarios table tbody td:nth-child(5) {
+  white-space: nowrap;
+}
+body .contenedor-usuarios table tbody tr:hover {
+  cursor: pointer;
+}
+body .contenedor-usuarios .table-bordered {
+  border: 1px solid #ddd;
+}
+body .contenedor-usuarios .pagination .page-item.active .page-link {
+  background-color: var(--amarillo);
+  border-color: var(--amarillo);
+  color: var(--blanco);
+}
+body .contenedor-usuarios .btn {
+  display: inline-block;
+  padding: 0px 8px;
+  margin-right: 5px;
+  font-size: 0.875rem;
+}
+body .contenedor-usuarios .row {
+  padding-top: 6px;
+}
+
+/*# sourceMappingURL=CUS-7.css.map */

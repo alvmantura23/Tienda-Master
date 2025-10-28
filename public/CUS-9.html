@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar/Actualizar Producto</title>
+    <link rel="stylesheet" href="CUS-9.css">
+
+    <!-- Enlace a la librería FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+     
+    <!-- Enlace a la hoja de estilos de MDB UI Kit -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.10.2/mdb.min.css">
+    
+    <!-- Enlace a la hoja de estilos de DataTables CSS -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
+</head>
+<body>
+  <div class="contenedor-usuarios">
+    <div class="contenedor-inventario">    
+      <div class="datos">
+        <div class="administrador"><span class="fas fa-user-shield" id="administrador">Administrador:</span> </div>
+        <div class="fecha"><span class="fas fa-calendar-alt" id="fecha">Fecha:</span> </div>
+      </div>
+      <div class="producto">
+        <div class="imagen">
+            <div id="cuadroImagen" class="cuadro-imagen"></div>
+          <div class="subir-imagen">
+            <label for="imagenProducto" class="form-label">Imagen del Producto</label>
+            <div class="subir">
+              <input type="file" class="form-control" id="imagenProducto" accept="image/*" hidden>
+              <label class="custom-file-upload" for="imagenProducto">Seleccionar archivo</label>
+              <span id="file-chosen" >Ningún archivo seleccionado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="detalles">
+          <div class="mb-3">
+            <label for="productoId" class="form-label">ID o Nombre del Producto</label>
+            <div class="input-group">
+                <input type="text" class="form-control" id="productoId" >
+                <button class="btn btn-outline-primary" id="btnVerificar"><i class="fas fa-search"></i> Verificar</button>
+            </div>
+          </div>
+
+          <!-- Nombre del Producto -->
+          <div class="col-md-6 mb-3">
+            <label for="nombreProducto" class="form-label">Producto:</label>
+            <input type="text" class="form-control" id="nombreProducto"  required>
+          </div>
+
+          <!-- Marca del Producto -->
+          <div class="col-md-6 mb-3">
+            <label for="marcaProducto" class="form-label">Marca:</label>
+            <input type="text" class="form-control" id="marcaProducto" required>
+          </div>
+
+
+          <div class="col-md-6 mb-3">
+            <label for="tallaProducto" class="form-label">Talla:</label>
+            <input type="number" class="form-control" id="tallaProducto" placeholder="0" required>
+          </div>
+
+           <!-- Cantidad del Producto -->
+          <div class="col-md-6 mb-3">
+            <label for="cantidadProducto" class="form-label">Cantidad:</label>
+            <input type="number" class="form-control" id="cantidadProducto" placeholder="0" required>
+          </div>
+
+
+
+          <!-- Precio del Producto -->
+          <div class="col-md-6 mb-3">
+            <label for="precioProducto" class="form-label">Precio:</label>
+            <div class="input-group">
+                <span class="input-group-text">$</span>
+                <input type="number" class="form-control" id="precioProducto" placeholder="0" required>
+            </div>
+          </div>
+
+        
+        </div>
+      </div> 
+      <div class="guardar">
+        <button type="submit" class="btn btn-primary" id="btnGuardar"><span class="fas fa-save"></span> Guardar Producto</button>
+      </div>
+    </div>
+</div>
+
+ <!-- jQuery -->
+ <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+ <script src="CUS-9.js"></script>
+
+ <!-- MDB UI Kit JS -->
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.10.2/mdb.min.js"></script>
+ 
+ <!-- DataTables JS -->
+ <script src="https://cdn.datatables.net/1.11.5/js/jquery.dataTables.min.js"></script>
+ <script src="https://cdn.datatables.net/1.11.5/js/dataTables.bootstrap5.min.js"></script>
+</body>
+</html>

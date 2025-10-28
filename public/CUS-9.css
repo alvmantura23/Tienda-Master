@@ -1,0 +1,172 @@
+@charset "UTF-8";
+:root {
+  --azul: #050A3A;
+  --gris: #D4D7EB;
+  --blanco: #FFFFFF;
+  --amarillo: #ffa900;
+  --verde: #00b74a;
+  --rojo: #f93154;
+  --verde-oscuro: #00913b;
+  --rojo-oscuro: #f80c35;
+  --negro: #000000;
+}
+
+body {
+  margin: 0;
+  display: 0;
+  width: 100vw;
+  height: 100vh;
+}
+body * {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+body .contenedor-usuarios {
+  width: 100%;
+  height: 100%;
+  background-color: var(--gris);
+  padding: 20px;
+  overflow: hidden;
+}
+body .contenedor-usuarios .contenedor-inventario {
+  display: flex;
+  flex-direction: column;
+  height: 535px;
+  justify-content: center;
+  box-sizing: border-box;
+  background-color: var(--blanco);
+  border-radius: 2%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+body .contenedor-usuarios .contenedor-inventario .datos {
+  padding: 0px 20px;
+  display: flex;
+  width: 100%;
+  height: 70px;
+  background-color: var(--blanco);
+  align-items: center;
+  justify-content: space-between;
+}
+body .contenedor-usuarios .contenedor-inventario .datos .fecha {
+  margin-right: 120px;
+  color: var(--azul);
+}
+body .contenedor-usuarios .contenedor-inventario .datos .administrador {
+  color: var(--azul);
+}
+body .contenedor-usuarios .contenedor-inventario .producto {
+  display: flex;
+  width: 100%;
+  height: calc(100% - 140px);
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen {
+  display: flex;
+  width: 50%;
+  height: 100%;
+  background-color: var(--blanco);
+  flex-direction: column;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen .cuadro-imagen {
+  display: flex;
+  width: 80%;
+  height: 65%; /* Puedes ajustar esto según tus necesidades */
+  background-color: var(--blanco);
+  margin: 0 0 23px 45px;
+  overflow: hidden; /* Oculta cualquier parte de la imagen que sobresalga */
+  position: relative; /* Para el posicionamiento de la imagen */
+  justify-content: center;
+  align-items: center;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen .cuadro-imagen .img-fluid {
+  width: 70%;
+  height: 70%;
+  object-fit: cover; /* Asegura que la imagen cubra el cuadro sin distorsionarse */
+  position: absolute; /* Permite que la imagen ocupe todo el espacio del cuadro */
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen .subir-imagen {
+  margin: 0 0 0 30px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen .subir-imagen .form-label {
+  color: var(--azul);
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen .subir-imagen span {
+  border-color: var(--azul);
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen .subir-imagen .subir .custom-file-upload {
+  display: inline-block;
+  padding: 5px 20px;
+  background-color: var(--azul);
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 40%;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .imagen .subir-imagen .subir #file-chosen {
+  margin-left: 10px;
+  font-size: 14px;
+  color: #343a40;
+  border-color: var(--azul);
+}
+body .contenedor-usuarios .contenedor-inventario .producto .detalles {
+  display: flex;
+  width: 50%;
+  height: 100%;
+  background-color: var(--blanco);
+  flex-direction: column;
+  padding: 0 40px;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .detalles .btn {
+  background-color: var(--azul);
+  color: var(--blanco);
+  font-weight: bold;
+  border-color: var(--azul);
+}
+body .contenedor-usuarios .contenedor-inventario .producto .detalles .col-md-6 {
+  width: 100%;
+  display: flex;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .detalles .form-label {
+  justify-content: end;
+  color: var(--azul);
+  margin-right: 14px;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .detalles input {
+  border-color: var(--azul);
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .detalles span {
+  color: var(--azul);
+  border-color: var(--azul);
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+body .contenedor-usuarios .contenedor-inventario .producto .detalles select {
+  border-color: var(--azul);
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+body .contenedor-usuarios .contenedor-inventario .guardar {
+  display: flex;
+  width: 100%;
+  height: 70px;
+  background-color: var(--blanco);
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+body .contenedor-usuarios .contenedor-inventario .guardar .btn {
+  height: 70%;
+  background-color: var(--azul);
+}
+
+/*# sourceMappingURL=CUS-9.css.map */
